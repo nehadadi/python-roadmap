@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Python Roadmap</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+padding:30px;
+color:white;
+}
+
+h1{
+text-align:center;
+margin-bottom:40px;
+font-size:3rem;
+}
+
+.roadmap{
+max-width:800px;
+margin:auto;
+}
+
+.phase{
+background:linear-gradient(135deg,#06b6d4,#3b82f6);
+margin:15px 0;
+border-radius:15px;
+overflow:hidden;
+cursor:pointer;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.phase:hover{
+transform:scale(1.03);
+}
+
+.phase-header{
+padding:20px;
+font-size:1.4rem;
+font-weight:bold;
+text-align:center;
+}
+
+.phase-content{
+display:none;
+background:white;
+color:black;
+padding:20px;
+}
+
+.arrow{
+text-align:center;
+font-size:40px;
+color:#22c55e;
+margin:5px 0;
+}
+
+pre{
+background:#1e293b;
+color:#22c55e;
+padding:15px;
+border-radius:10px;
+overflow-x:auto;
+margin-top:10px;
+}
+
+h3{
+color:#2563eb;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>🐍 Python Learning Roadmap</h1>
+
+<div class="roadmap">
+
+<div class="phase">
+<div class="phase-header">
+🚀 Phase 1: Python Basics
+</div>
+
+<div class="phase-content">
+
+<h3>Variables</h3>
+
+<pre>
+name = "John"
+age = 20
+</pre>
+
+<h3>Data Types</h3>
+
+<pre>
+int
+float
+str
+bool
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+⚡ Phase 2: Conditions
+</div>
+
+<div class="phase-content">
+
+<h3>if</h3>
+
+<pre>
+if age >= 18:
+    print("Adult")
+</pre>
+
+<h3>if else</h3>
+
+<pre>
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+🔁 Phase 3: Loops
+</div>
+
+<div class="phase-content">
+
+<h3>For Loop</h3>
+
+<pre>
+for i in range(5):
+    print(i)
+</pre>
+
+<h3>While Loop</h3>
+
+<pre>
+count = 1
+
+while count <= 5:
+    print(count)
+    count += 1
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+🛠️ Phase 4: Functions
+</div>
+
+<div class="phase-content">
+
+<h3>Function Syntax</h3>
+
+<pre>
+def greet():
+    print("Hello")
+</pre>
+
+<h3>Return Example</h3>
+
+<pre>
+def add(a,b):
+    return a+b
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+🏗️ Phase 5: OOP
+</div>
+
+<div class="phase-content">
+
+<pre>
+class Student:
+
+    def __init__(self,name):
+        self.name=name
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+📚 Phase 6: Libraries
+</div>
+
+<div class="phase-content">
+
+<pre>
+import math
+import random
+import pandas
+import numpy
+</pre>
+
+</div>
+</div>
+
+<div class="arrow">⬇️</div>
+
+<div class="phase">
+<div class="phase-header">
+🔥 Phase 7: Projects
+</div>
+
+<div class="phase-content">
+
+<ul>
+<li>Calculator</li>
+<li>To-Do App</li>
+<li>Weather App</li>
+<li>Expense Tracker</li>
+<li>Chat App</li>
+</ul>
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+const phases = document.querySelectorAll(".phase");
+
+phases.forEach(phase => {
+
+phase.addEventListener("click", () => {
+
+const content = phase.querySelector(".phase-content");
+
+if(content.style.display==="block"){
+content.style.display="none";
+}
+else{
+content.style.display="block";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
